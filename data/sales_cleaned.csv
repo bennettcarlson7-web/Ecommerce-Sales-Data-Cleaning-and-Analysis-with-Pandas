@@ -1,0 +1,7 @@
+order_id,customer_name,product,category,quantity,price,order_date,country,revenue
+1001,John,Laptop,Electronics,1,1200.0,2026-05-01,USA,1200.0
+1002,Sarah,Headphones,Electronics,2,150.0,2026-05-01,USA,300.0
+1003,Michael,Desk,Furniture,1,450.0,2026-05-02,Canada,450.0
+1004,Emma,Coffee Mug,Kitchen,5,20.0,2026-05-03,UK,100.0
+1006,John,Laptop,Electronics,1,1200.0,2026-05-01,USA,1200.0
+1008,Sarah,Notebook,Office,3,15.0,2026-05-06,USA,45.0
